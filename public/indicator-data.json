@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-11-15T07:29:34.710415+00:00",
+  "lastUpdated": "2026-11-22T07:43:39.879218+00:00",
   "updatedBy": "automated",
   "indicators": {
-    "weeklyHigherLow": "bearish",
+    "weeklyHigherLow": "neutral",
     "stablecoinSupply": "neutral",
     "halvingCycle": "bearish",
-    "globalM2": "neutral",
+    "globalM2": "bullish",
     "financialConditions": "bullish",
     "mvrvZScore": "bullish",
     "realizedPrice": "neutral",
