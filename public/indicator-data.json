@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-20T05:52:09.678132+00:00",
+  "lastUpdated": "2026-12-27T06:48:52.419594+00:00",
   "updatedBy": "automated",
   "indicators": {
     "weeklyHigherLow": "neutral",
     "stablecoinSupply": "neutral",
     "halvingCycle": "bearish",
-    "globalM2": "bearish",
+    "globalM2": "bullish",
     "financialConditions": "bullish",
     "mvrvZScore": "bullish",
     "realizedPrice": "bullish",
@@ -14,7 +14,7 @@
     "puellMultiple": "neutral",
     "ahr999": "neutral",
     "hashRibbons": "bearish",
-    "sopr": "bearish",
-    "lthSupply": "bearish"
+    "sopr": "neutral",
+    "lthSupply": "neutral"
   }
 }
